@@ -1,4 +1,4 @@
-# Maritime Telemetry Edge Gateway (NMEA 0183 & Modbus RTU/TCP)
+[![Maritime Gateway CI](https://github.com/KalamakisGeorge/maritime-telemetry-edge-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/KalamakisGeorge/maritime-telemetry-edge-gateway/actions/workflows/ci.yml)
 
 ![CI Status](https://github.com/KalamakisGeorge/maritime-telemetry-edge-gateway/actions/workflows/ci.yml/badge.svg)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)
